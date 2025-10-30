@@ -1,0 +1,80 @@
+.forgot-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #004aad, #00b4d8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.forgot-box {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  width: 350px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+.forgot-box h2 {
+  margin-bottom: 20px;
+  color: #004aad;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  text-align: left;
+  font-weight: 500;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #004aad;
+  box-shadow: 0 0 4px rgba(0, 74, 173, 0.3);
+}
+
+button {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background: #004aad;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #005ce6;
+}
+
+.msg {
+  margin-top: 10px;
+  color: #004aad;
+  font-weight: 500;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,201 @@
+/* 📊 History Page - SafeCryptoStocks Dashboard */
+
+.history-page {
+  background-color: #f9fafc;
+  min-height: 100vh;
+  padding: 40px 60px;
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+}
+
+/* Header */
+.history-page h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.history-page .subtitle {
+  font-size: 1rem;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+/* Summary Section */
+.history-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.history-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  text-align: center;
+  border-top: 5px solid #ff9800;
+  transition: all 0.3s ease;
+}
+
+.history-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.history-card h3 {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.history-card p {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+/* Profit & Loss Colors */
+.profit {
+  color: #16a34a;
+}
+
+.loss {
+  color: #dc2626;
+}
+
+/* Filter Section */
+.filter-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 15px 25px;
+  margin-bottom: 30px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  max-width: 350px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+.date-filters {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.date-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.date-input input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.9rem;
+}
+
+.icon {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* Table Section */
+.history-table-container {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  overflow-x: auto;
+}
+
+.history-table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table-container th,
+.history-table-container td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.history-table-container th {
+  color: #64748b;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  background-color: #f8fafc;
+}
+
+.history-table-container tr:hover {
+  background-color: #f9fafb;
+  transition: 0.2s ease;
+}
+
+/* Buy / Sell Colors */
+.buy {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.sell {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+/* No Results */
+.no-results {
+  text-align: center;
+  padding: 20px;
+  color: #64748b;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .history-page {
+    padding: 20px;
+  }
+
+  .filter-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .date-filters {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .history-table-container th,
+  .history-table-container td {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+}

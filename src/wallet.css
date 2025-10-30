@@ -1,0 +1,208 @@
+/* 💰 Wallet Page - SafeCryptoStocks Design */
+
+.wallet-page {
+  background-color: #f9fafc;
+  min-height: 100vh;
+  padding: 40px 60px;
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+}
+
+/* Header */
+.wallet-page h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.wallet-page .subtitle {
+  font-size: 1rem;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+/* Wallet Summary Section */
+.wallet-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.wallet-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border-top: 5px solid transparent;
+}
+
+.wallet-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+
+.main-card {
+  border-top-color: #ff9800;
+}
+
+.wallet-card h3 {
+  color: #64748b;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.wallet-card .balance {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.wallet-card .positive {
+  color: #16a34a;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.wallet-card .negative {
+  color: #dc2626;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+/* Wallet Icon */
+.wallet-icon {
+  color: #ff9800;
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+.wallet-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  outline: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.deposit {
+  background-color: #16a34a;
+  color: white;
+}
+
+.btn.withdraw {
+  background-color: #dc2626;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* Transaction Table */
+.transaction-container {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+}
+
+.transaction-container h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.transaction-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transaction-container th,
+.transaction-container td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.transaction-container th {
+  color: #64748b;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  background-color: #f8fafc;
+}
+
+.transaction-container tr:hover {
+  background-color: #f9fafb;
+}
+
+/* Transaction Types */
+.type {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.deposit-type {
+  color: #16a34a;
+}
+
+.withdraw-type {
+  color: #dc2626;
+}
+
+/* Status Colors */
+.status {
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 4px 8px;
+  text-align: center;
+}
+
+.status.completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status.pending {
+  background-color: #fff3cd;
+  color: #b45309;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .wallet-page {
+    padding: 20px;
+  }
+
+  .wallet-card {
+    padding: 20px;
+  }
+
+  .transaction-container th,
+  .transaction-container td {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+}

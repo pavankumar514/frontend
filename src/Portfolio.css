@@ -1,0 +1,156 @@
+/* 🌙 Portfolio Page Design */
+
+.portfolio-page {
+  background: linear-gradient(to bottom right, #f8fafc, #eef2ff);
+  min-height: 100vh;
+  padding: 40px 60px;
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+}
+
+/* 🔹 Header */
+.portfolio-page h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #1e293b;
+}
+
+/* 🔹 Summary Cards */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.summary-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  padding: 25px;
+  transition: all 0.3s ease;
+  border-top: 5px solid transparent;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+}
+
+.summary-card:nth-child(1) {
+  border-top-color: #ff9800;
+}
+.summary-card:nth-child(2) {
+  border-top-color: #4caf50;
+}
+.summary-card:nth-child(3) {
+  border-top-color: #2196f3;
+}
+.summary-card:nth-child(4) {
+  border-top-color: #9c27b0;
+}
+
+.summary-card h2 {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.summary-card p {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* 🔹 Table Styling */
+.table-container {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  padding: 30px;
+  margin-bottom: 40px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #f1f5f9;
+}
+
+th {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #64748b;
+  padding: 14px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+td {
+  padding: 14px;
+  font-size: 0.95rem;
+  color: #1e293b;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+tr:hover {
+  background-color: #f9fafb;
+}
+
+/* 🔹 Chart Section */
+.chart-container {
+  background: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.chart-container h2 {
+  margin-bottom: 20px;
+  color: #1e293b;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.charts-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 40px;
+  align-items: center;
+}
+
+/* 🔹 Hover & Tooltip Enhancements */
+.recharts-pie-sector:hover {
+  filter: brightness(1.1);
+  transform: scale(1.03);
+  transition: all 0.2s ease;
+}
+
+.recharts-tooltip-wrapper {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 768px) {
+  .portfolio-page {
+    padding: 20px;
+  }
+
+  .summary-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  table th,
+  table td {
+    font-size: 0.8rem;
+    padding: 10px;
+  }
+}

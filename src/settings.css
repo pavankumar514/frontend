@@ -1,0 +1,219 @@
+/* ⚙️ Settings Page - SafeCryptoStocks Dashboard */
+
+.settings-page {
+  background-color: #f9fafc;
+  min-height: 100vh;
+  padding: 40px 60px;
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+}
+
+/* Header */
+.settings-page h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.settings-page .subtitle {
+  font-size: 1rem;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+/* Cards */
+.settings-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+/* Profile Header */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.profile-icon {
+  font-size: 3rem;
+  color: #ff9800;
+}
+
+.profile-header h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.profile-header p {
+  font-size: 0.95rem;
+  color: #64748b;
+}
+
+/* Form Inputs */
+.profile-body .input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.3s;
+  background-color: #fff;
+}
+
+.input-group textarea {
+  resize: none;
+  height: 70px;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #ff9800;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn.edit {
+  background-color: #ff9800;
+  color: #fff;
+}
+
+.btn.save {
+  background-color: #16a34a;
+  color: #fff;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* Password Section */
+.settings-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon {
+  color: #64748b;
+}
+
+/* Theme Customization */
+.theme-options {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.theme-circle {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.3s ease;
+}
+
+.theme-circle.active {
+  border-color: #1e293b;
+  transform: scale(1.15);
+}
+
+.theme-circle.orange {
+  background-color: #ff9800;
+}
+.theme-circle.purple {
+  background-color: #9333ea;
+}
+.theme-circle.green {
+  background-color: #16a34a;
+}
+.theme-circle.blue {
+  background-color: #3b82f6;
+}
+
+.theme-note {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .settings-page {
+    padding: 20px;
+  }
+
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* 🔹 Link to Change Password */
+.link-password {
+  color: #ff8a00;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link-password:hover {
+  text-decoration: underline;
+}
+
+/* 🔹 Back button styling in ChangePassword page */
+.back-link {
+  background: none;
+  border: none;
+  color: #ff8a00;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #1e293b;
+}
